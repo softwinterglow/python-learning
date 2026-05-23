@@ -26,10 +26,29 @@
 
 ## to print factorial number
 
-def fact(n):
-    if n==0 or n==1:
-        return 1
-    else:
-        return n*fact(n-1)
+# def fact(n):
+#     if n==0 or n==1:
+#         return 1
+#     else:
+#         return n*fact(n-1)
     
-print(fact(4))    
+# print(fact(4))    
+
+
+def sum_of_digits(n):
+    # base case
+    if n == 0:
+        return 0
+
+    # recursive case
+    return (n % 10) + sum_of_digits(n // 10)
+
+
+def main():
+    num = int(input("Enter a number: "))
+    result = sum_of_digits(num)
+    print("Sum of digits:", result)
+
+
+if __name__ == "__main__":
+    main()
